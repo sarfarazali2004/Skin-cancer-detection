@@ -1,0 +1,2 @@
+testing_data_set=https://drive.google.com/drive/folders/1wQ1DMbkA_cCs-PVJzaWwcTxaghpP7T2Z?usp=sharing
+training_data_set=https://drive.google.com/drive/folders/1VmJQ1qKj9R_Nopd4DGH6dmqjcnQIgoH6?usp=sharing
